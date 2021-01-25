@@ -4,8 +4,11 @@ I hope these concepts help you get started with LWC because it's more than just 
 
 1) You have to use `sfdx-cli` to deploy LWC to an org, but most of the pain is taken by VSCode.
     - Forget the trailheads, these docs for [getting started](https://developer.salesforce.com/tools/vscode/en/getting-started/install) give you a better end to end knowledge.
+    - VSCode [Salesforce Extensions](https://developer.salesforce.com/tools/vscode/en/getting-started/install/#salesforce-extensions-for-visual-studio-code) give VSCode's [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) a bunch of `SFDX:` actions to help you do actions with the `sfdx-cli`.
 
 2) Scratch orgs / Packages aren't required to work with LWC, you can do the [org development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#org-development-model) which uses sandboxes.
+    - You can learn scratch orgs / package development at your own pace and figure out the `push/pull` vs `deploy/retrieve`.
+    - With org development, you can put your entire org into one "project". If you can, and want to, separate your org into packages that is optimization for later.
 
 3) Use a package manager (npm, yarn etc) to install `sfdx-cli` globally.
     - Many times you'll want finite control over which version to (re)install because Salesforce...
@@ -20,6 +23,7 @@ I hope these concepts help you get started with LWC because it's more than just 
 
 5) ES6 (JavaScript 2015, like car model years) was the 2nd major revision of JS and everything after is "modern" JS.
     - Any reference docs using ES6 just means "JavaScript after 2015".
+    - You can google `ES6 tutorials`, `ES6 features` or even `ES6 tricks` to accelerate your self-learning.
 
 6) Events in JavaScript can be confusing at first. Couple of good resources:
     - Events up, Props (and @api methods) down trailhead [here](https://trailhead.salesforce.com/en/content/learn/modules/lightning-web-components-basics/handle-events-in-lightning-web-components).
@@ -27,4 +31,16 @@ I hope these concepts help you get started with LWC because it's more than just 
     - Inter-technology [event architecture](https://developer.salesforce.com/blogs/developer-relations/2017/01/lightning-visualforce-communication.html).
     - Official LWC [docs around events](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.events) are worth reviewing in detail (and bookmarking as you learn).
 
-4) 
+7) LWC is separated into LWC-OSS (i.e. LWC off platform, LWC open source) and LWC (LWC on platform, just "LWC").
+    - It is very unlikely you will need to learn about LWC-OSS at the beginning of this journey.
+    - Anytime you read about Node.js, use LWC outside SFDC, use LWC in VF, skip that for now.
+
+8) The [LWC dev guide](https://developer.salesforce.com/docs/component-library/documentation/en/lwc) isn't the only place to learn about how lwc behaves. Even though you don't need to know the details about LWC-OSS, their docs can give [additional insight](https://lwc.dev/guide/html_templates) that do not show up in the LWC dev guide.
+    - Most of it works on platform, but some things don't! Take the LWC-OSS dev guide as supplemental information and not truth as to how lwc on platform behaves.
+
+9) It's ok get get inspiration when first learning LWC. There are two great sources:
+    - [lwc-recipes](https://github.com/trailheadapps/lwc-recipes).
+    - [lwc-recipes-oss](https://github.com/trailheadapps/lwc-recipes-oss).
+    - Even the way the project folder is set up, including various config files (`.gitignore`, `.prettierrc` etc) can help guide how you should set up your first LWC related project.
+
+10) For intermediate LWC, specifically how they work in Screen Flows, UnofficialSF [has page components](https://unofficialsf.com/lightning-pages-home/) from various authors and links to their github so you can reverse engineer working examples.
