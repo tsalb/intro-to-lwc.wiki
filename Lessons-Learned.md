@@ -72,3 +72,8 @@ I hope these concepts help you get started with LWC because it's more than just 
 13) Complicated payloads between LWC (client) <=> Apex (server) don't have to be difficult, you can use `Map<String, Object>` to transport your JSON.
     - Here's my [response](https://salesforce.stackexchange.com/a/257098/718) to a question on StackExchange about this.
     - You forgo strong typing (Using an Apex class to serialalize/deserialize it) in favor of flexibility. Good for the development phase.
+
+14) The following things are kind of difficult in LWC:
+    - Event messaging for complex apps are hard, so I [solved that](https://github.com/tsalb/lwc-utils/wiki/messageService).
+    - Datatables are hard, so I [solved that](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable).
+    - Dialogs / modals so hard, so I [solved that](https://github.com/tsalb/lwc-utils/blob/b31f33a1974b9b0b510963ce8a546945c4156d18/utils-recipes/main/default/lwc/soqlDatatableLauncherExample/soqlDatatableLauncherExample.js#L56).
