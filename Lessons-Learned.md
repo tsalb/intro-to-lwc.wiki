@@ -44,3 +44,21 @@ I hope these concepts help you get started with LWC because it's more than just 
     - Even the way the project folder is set up, including various config files (`.gitignore`, `.prettierrc` etc) can help guide how you should set up your first LWC related project.
 
 10) For intermediate LWC, specifically how they work in Screen Flows, UnofficialSF [has page components](https://unofficialsf.com/lightning-pages-home/) from various authors and links to their github so you can reverse engineer working examples.
+
+11) **Everyone** should go through this workflow / evaluation phase unless you have prior experience with LWC and already know their pitfalls in your situation (ISVs and Managed Packages - I'm looking at you):
+    - For overall UI Design: 
+        - Can I align to [SLDS](https://www.lightningdesignsystem.com/)? 
+        - If so, does a [Base Component](https://developer.salesforce.com/docs/component-library/overview/components) exist?
+        - What is a high level component tree?
+            - Is my top level component an LWC container so this component has many children akin to a Single Page Application?
+            - Is my top level component an App/Record Flexipage so there are multiple sibling components on the page?
+            - Is my top level, or some children, going to be used in a Screen Flow? Another declarative tool like Quick Actions?
+    - For getting SFDC Data: 
+        - Is there a Lightning Data Service ([LDS](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.reference_ui_api)) Adapter already made for me?
+        - If not, or I know their limitations, how should I call my apex?
+
+12) Two ways to call apex:
+    - `wire`
+        - Only use this if you need **reactivity** from your UI, canonical example is typeahead search.
+        - Or, if you have to use LDS adapters.
+    - `imperatively`
