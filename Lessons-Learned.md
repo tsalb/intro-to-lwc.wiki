@@ -14,7 +14,7 @@ I hope these concepts help you get started with LWC because it's more than just 
     - Many times you'll want finite control over which version to (re)install because Salesforce...
 
 4) Brush up on JS fundamentals before reading LWC code:
-    - Free intro to `You Don't Know JS`, [1st edition](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/README.md), [2nd edition but only first two books](https://github.com/getify/You-Dont-Know-JS#titles).
+    - Free intro to **You Don't Know JS**, [1st edition](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/README.md), [2nd edition but only first two books](https://github.com/getify/You-Dont-Know-JS#titles).
     - MDN web docs for Basics:
         - [JS basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics), [looping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration), [functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions), [expressions/operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators), JS Object [high level](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects) and [low level](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Details_of_the_Object_Model) overviews, [keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections), and [promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises).
     - MDN web docs for Intermediate:
