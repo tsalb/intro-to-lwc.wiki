@@ -69,5 +69,5 @@ I hope these concepts help you get started with LWC because it's more than just 
     - `imperatively`
         - Fancy name for "on-demand" / "when I want to".
 
-13) Complicated payloads from LWC (client) => Apex (server) don't have to be difficult, you can use `Map<String, Object>` to transport your JSON.
+13) Complicated payloads between LWC (client) <=> Apex (server) don't have to be difficult, you can use `Map<String, Object>` to transport your JSON.
     - Here's my [response](https://salesforce.stackexchange.com/a/257098/718) to a question on StackExchange about this.
