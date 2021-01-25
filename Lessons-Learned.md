@@ -71,3 +71,4 @@ I hope these concepts help you get started with LWC because it's more than just 
 
 13) Complicated payloads between LWC (client) <=> Apex (server) don't have to be difficult, you can use `Map<String, Object>` to transport your JSON.
     - Here's my [response](https://salesforce.stackexchange.com/a/257098/718) to a question on StackExchange about this.
+    - You forgo strong typing (Using an Apex class to serialalize/deserialize it) in favor of flexibility. Good for the development phase.
