@@ -59,8 +59,15 @@ I hope these concepts help you get started with LWC because it's more than just 
         - Is there a Lightning Data Service ([LDS](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.reference_ui_api)) Adapter already made for me?
         - If not, or I know their limitations, how should I call my apex?
 
-12) Two ways to call apex:
+12) Two ways to call Apex:
     - `wire`
         - Only use this if you need **reactivity** from your UI, canonical example is typeahead search.
         - Or, if you have to use LDS adapters.
+        - Wires have some interesting behavior you have to account for. Details [here](https://github.com/tsalb/intro-to-lwc/tree/exercise-3#7-serverside-apex---wire).
+        - You can't control order of multiple wires **yet** (IIRC it's on the roadmap)
+            - HOWEVER, you can control by assignment to the `$` bound variable *to control that order*.
     - `imperatively`
+        - Fancy name for "on-demand" / "when I want to".
+
+13) Payloads from LWC (client) => Apex (server) don't have to be complicated, you can use `Map<String, Object>` to transport your data.
+    - Here's my [response](https://salesforce.stackexchange.com/a/257098/718) to a question on StackExchange about this.
