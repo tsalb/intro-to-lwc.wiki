@@ -48,8 +48,10 @@ I hope these concepts help you get started with LWC because it's more than just 
 11) **Everyone** should go through this workflow / evaluation phase unless you have prior experience with LWC and already know their pitfalls in your situation (ISVs and Managed Packages - I'm looking at you):
     - For overall UI Design: 
         - Can I align to [SLDS](https://www.lightningdesignsystem.com/)? 
-        - If so, does a [Base Component](https://developer.salesforce.com/docs/component-library/overview/components) exist?
-        - What is a high level component tree?
+            - If yes, does a [Base Component](https://developer.salesforce.com/docs/component-library/overview/components) exist?
+            - If no or there is no Base Component:
+                - Do I have the time and skillset to borrow from the [SLDS Component Blueprints](https://www.lightningdesignsystem.com/components/overview/) or create my custom styled LWC? 
+        - What is the (rough) level component tree?
             - Is my top level component an LWC container so this component has many children akin to a Single Page Application?
             - Is my top level component an App/Record Flexipage so there are multiple sibling components on the page?
             - Is my top level, or some children, going to be used in a Screen Flow? Another declarative tool like Quick Actions?
