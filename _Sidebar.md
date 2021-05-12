@@ -11,6 +11,7 @@
   - [Lexicon](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-lexicon)
   - [Gotchas](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-first-steps)
   - [Minimum Fundamentals](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-fundamentals)
+  - [Locker](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-locker)
   - [Debugging Quirks](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-debugging-quirks)
   - [SLDS](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-slds)
   - [Base Components](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-base-components)
