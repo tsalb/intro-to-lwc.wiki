@@ -11,6 +11,7 @@
   - [Lexicon](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-lexicon)
   - [Gotchas](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-first-steps)
   - [Minimum Fundamentals](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-fundamentals)
+  - [Debugging Quirks](https://github.com/tsalb/intro-to-lwc/wiki/lwc-101-debugging-quirks)
 - [LWC 201](https://github.com/tsalb/intro-to-lwc/wiki/lwc-201)
   - [Serverside Considerations](https://github.com/tsalb/intro-to-lwc/wiki/lwc-201-serverside)
   - [Lifecycle Considerations](https://github.com/tsalb/intro-to-lwc/wiki/lwc-201-lifecycle)
