@@ -26,3 +26,4 @@
   - [Lightning Data Service - Advanced](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-lds-advanced)
   - [API Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-api-design)
   - [Lifecycle and State Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-lifecycle-and-state-design)
+- [Lessons Learned](https://github.com/tsalb/intro-to-lwc/wiki/lessons-learned)
