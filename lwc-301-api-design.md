@@ -3,7 +3,7 @@ When designing LWCs for reusability, there are a couple of fundamental blocks of
 - `@api` decorator
 - `slots`
 - Event Bubbling
-- App Builder and/or template composition (as a child)
+- Declarative Tooling
 
 ## @api decorator
 
@@ -81,4 +81,22 @@ handleSelected(event) {
 }
 ```
 
+## Declarative Tooling
 
+#### Screen Flows
+
+As a primer, please refer to this architect decision guide on [building forms](https://architect.salesforce.com/design/decision-guides/build-forms/) to get insight on the direction SFDC is going with its declarative tooling and how LWCs can fit into those solutions.
+
+Per the above, we know that SFDC is going to have continued investment in Screen Flows, one of the best "OOTB" solutions for dealing with multi-screen user journeys. This has replaced my need for writing wizards, and I believe you should follow suit if you can align to some of the UX quirks and limitations.
+
+This could be an entire wiki in itself, but I'll include a few references on how to get started there:
+```
+TODO:
+```
+
+> Note: [Custom Property Editors](https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.use_flow_custom_property_editor) (CPE) can get your design menu closer to how native components can be configured in a screen flow. **HOWEVER** I personally do not think they are ready for prime time. There is significant overhead you need to really make use of them, including possibly installing a managed package authored by UnofficialSF.
+> 
+> In short, as of Summer 21 (api v52), please avoid CPE unless you are willing to accept the astronomical overhead of implementing CPE. This is a high cost, low reward item unless you are an ISV who wants high fidelity design menus in your Screen Flow LWCs.
+#### App Builder
+
+The other declarative tool that we often see LWCs being design time configured is at the App Builder layer via the design properties. Building on the first section, `@api decorator`, once you get the ergonomics sorted out you can extend them into the App Builder by exposing your suite of `@api` decorated props to the App Builder.
