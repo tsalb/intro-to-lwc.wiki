@@ -25,4 +25,4 @@
   - [Inter Component Communication](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-inter-comms)
   - [Lightning Data Service - Advanced](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-lds-advanced)
   - [API Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-api-design)
-  - [Lifecycle Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-lifecycle-design)
+  - [Lifecycle and State Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-lifecycle-and-state-design)
