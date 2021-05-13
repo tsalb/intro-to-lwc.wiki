@@ -9,3 +9,4 @@ To summarize the benefits of using something like `message-service`, they are:
 - Easy to understand design pattern.
 - Additional support for artificial boundaries.
     - For Lightning Service Console apps, scoping events to **only** the tab in front of your user.
+- Designed specifically for making Flexipage Composition a breeze.
