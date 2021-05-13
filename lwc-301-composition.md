@@ -41,3 +41,5 @@ Having a simple component tree makes event bubbling and communication to sibling
 > Note: If `grandChild` is a custom "base" component authored explicitly for reusability, we can ignore the depth there because from the perspective of the `parent`, your specific implementation, it is simply another "base" component to reuse.
 
 > Note 2: The [Hierarchy Communication](https://github.com/tsalb/intro-to-lwc/wiki/lwc-201-hierarchy-comms) section covers knowledge around how to coordinate comms from parent to child or vice versa. The next section [Inter Component Communication](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-inter-comms) will cover sibling and inter component communication, which is needed for complex lwc design.
+
+Finally, the last topic relating to composition is better discussed in [API Design](https://github.com/tsalb/intro-to-lwc/wiki/lwc-301-api-design) where we will cover concepts like api design in the form of `slots`, `properties`, `methods` and touch on `events` as well. 
