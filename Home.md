@@ -1,6 +1,6 @@
-Consider this wiki a syllabus created to guide you on your journey.
+Consider this wiki a syllabus created to guide you on your journey. It was created to provide nouns and topics for additional studying outside of this wiki. 
 
-Treat this as a source of supplemental nouns and topics along your LWC learning journey.
+Additionally, some sections will include curated links on what I think are good additional resources to learn from (or do a much better job than I ever could on the topic at hand).
 
 > Note: This wiki is currently a WIP. I will be going from 301 => 101 (working backwards).
 
