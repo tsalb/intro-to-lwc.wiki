@@ -1,4 +1,6 @@
-Consider this wiki a syllabus created to guide you on your journey. It was created to provide nouns and topics for additional studying outside of this wiki. 
+Consider this wiki a syllabus created to guide you on your journey.
+
+It was created to provide nouns and topics for additional studying outside of this wiki. 
 
 Additionally, some sections will include curated links on what I think are good additional resources to learn from (or do a much better job than I ever could on the topic at hand).
 
