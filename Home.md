@@ -8,11 +8,11 @@ Treat this as a source of supplemental nouns and topics along your LWC learning 
 
 > TODO: Add more detail below
 
-1) Pre-req, LWC will assume you have introductory / working knowledge in all these topics. **0% Complete**
+1) Pre-req, LWC will assume you have introductory / working knowledge in all these topics. [**0% Complete**]
 2) Follow the syllabus in this order:
-    - JS 201  **0% Complete**
-    - LWC 101 **0% Complete**
-    - LWC 201 **0% Complete**
-    - LWC 301 **90% Complete**
+    - JS 201  [**0% Complete**]
+    - LWC 101 [**0% Complete**]
+    - LWC 201 [**0% Complete**]
+    - LWC 301 [**90% Complete**]
 3) Refer to Lessons Learned at any time.
     - I'll slowly work these points into the sections above, for now consider this an artifact.
